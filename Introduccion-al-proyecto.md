@@ -4,7 +4,7 @@ Desarrollar una primera versión de un sistema web que permita centralizar y ges
 
 El MVP debe representar el proceso definido y validado con la ORI sin pretender automatizar completamente las interacciones externas que actualmente se realizan mediante correo, llamadas, reuniones, documentos físicos u otros medios.
 
-* Definiciones principales
+* [Definiciones principales](./definiciones-principales)
 * Roles y perfiles de usuario
 * Fujo principal
 * Reglas de Negocio
