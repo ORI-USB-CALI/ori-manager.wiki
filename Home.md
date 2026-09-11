@@ -4,8 +4,8 @@ Esta wiki contiene un conjunto de recursos y conocimientos para trabajar en el p
 
 Enlaces de interes:
 
-Introduccion al proyecto
-Lineamientos Desarrollo
-Lineamientos Testing
-Guia infraestructura y herramientas utilizadas
-Guia proceso de CI/CD
+* Introduccion al proyecto
+* Lineamientos Desarrollo
+* Lineamientos Testing
+* Guia infraestructura y herramientas utilizadas
+* Guia proceso de CI/CD
