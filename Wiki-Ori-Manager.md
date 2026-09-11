@@ -9,7 +9,7 @@ Enlaces de interes:
 * Introduccion al proyecto
 * Lineamientos Desarrollo
 * Lineamientos Testing
-* Guia herramientas de desarrollo
+* Guia infraestructura y herramientas utilizadas
 * Guia proceso de CI/CD
 
 
