@@ -5,5 +5,5 @@ Esta wiki contiene un conjunto de recursos y conocimientos para trabajar en el p
 Enlaces de interes:
 
 * [Lineamientos de desarrollo](./lineamientos-desarrollo)
-* [Lineamientos Testing](./Instalación-del-entorno-de-desarrollo)
+* [Instalación del entorno de desarrollo en Windows](./Instalación-del-entorno-de-desarrollo)
 * [Lineamientos Testing](./lineamientos-testing)
