@@ -6,5 +6,3 @@ Enlaces de interes:
 
 * [Lineamientos de desarrollo](./lineamientos-desarrollo)
 * [Lineamientos Testing](./lineamientos-testing)
-* [Guia infraestructura y herramientas utilizadas](./infra-herramientas)
-* [Guia proceso de CI/CD](./ci-cd)
