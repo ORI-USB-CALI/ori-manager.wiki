@@ -54,24 +54,63 @@ feat(auth): agregar validación de doble factor (2FA) en el login
 
 # Pull Request Policy
 
-Para asegurar la calidad del código antes de que llegue a `develop` o `main`, toda integración debe pasar por un Pull Request (PR).
+Para asegurar la calidad e integrar código de forma limpia, todo cambio debe pasar por un Pull Request (PR) obligatorio.
 
-* **Título descriptivo:** Debe seguir un formato similar a los commits (ej. `[FEATURE] Implementación de módulo de pagos`).
-* **Descripción obligatoria:** Utilizar la plantilla predefinida del repositorio explicando qué se hizo, por qué se hizo y cómo probarlo.
-* **Revisiones requeridas:** Todo PR necesita al menos **1 aprobación** de un desarrollador senior o de un miembro del equipo antes de poder hacerse el *merge*.
-* **Estado de los checks (CI/CD):** Las pruebas automatizadas (tests unitarios, linters, análisis de seguridad) deben pasar satisfactoriamente (*Green*). No se permite fusionar código con tests rotos.
-* **Resolución de conflictos:** Es responsabilidad del autor del PR mantener su rama actualizada con respecto a `develop` y resolver cualquier conflicto de código.
+* **Título del PR:** Debe ser claro e indicar la tarea o tipo de cambio (ej. `feat(auth): agregar flujo de login`).
+* **Aprobaciones necesarias:** Se requiere al menos **1 aprobación** de un par antes de poder realizar el merge.
+* **Checks automatizados:** Toda la suite de integración continua (CI) debe pasar exitosamente antes del merge.
+* **Plantilla obligatoria de PR:** Todo Pull Request debe completar los siguientes campos en su descripción:
+
+### Plantilla de Pull Request
+
+## Summary
+
+Describe briefly what this pull request changes and why.
+
+## Related issue / user story
+
+Closes #
+
+## Type of change
+
+- [ ] Feature
+- [ ] Bug fix
+- [ ] Refactor
+- [ ] Documentation
+- [ ] Infrastructure / configuration
+- [ ] Tests
+
+## Affected area
+
+- [ ] Frontend
+- [ ] Backend
+- [ ] Database
+- [ ] Infrastructure / DevOps
+- [ ] Documentation
+
+## Validation
+
+Describe the tests or checks performed.
+
+## Checklist
+
+- [ ] The project runs locally.
+- [ ] Tests related to the change pass.
+- [ ] Linting / static checks pass.
+- [ ] No credentials or secrets were committed.
+- [ ] Documentation was updated when required.
+- [ ] The PR contains only changes related to its purpose.
 
 ---
 
 # Proceso de revisión por QA
 
-Una vez que el código ha sido aprobado por desarrollo y se encuentra en un entorno de pruebas (*staging* o de integración), pasa al equipo de Control de Calidad (QA).
+Una vez que el código ha sido aprobado por desarrollo y se encuentra en el entorno pruebas *staging*(`develop`), pasa al equipo de Control de Calidad (QA).
 
-1. **Notificación:** El PR se marca con la etiqueta `ready-for-qa` una vez integrado en la rama correspondiente.
+1. **Notificación:** El PR se marca con la etiqueta `ready-for-qa` una vez integrado en la rama `develop`.
 2. **Pruebas funcionales:** QA valida los criterios de aceptación (*Acceptance Criteria*) definidos en la historia de usuario o tarea original.
 3. **Reporte de incidencias:** 
-   * Si se encuentran fallos, se reportará un *issue* en Jira/GitHub vinculando el PR afectado y se cambiará el estado a `changes-requested`.
+   * Si se encuentran fallos, se reportará un *issue* GitHub vinculando el PR afectado y se cambiará el estado a `changes-requested`, en este caso el desarrollador responsable debera crear la rama `bug-fix/*` a partir de `develop` para realizar las correcciones, luego se vuelve a integrar a `develop` y se repite el proceso.
    * Si pasa satisfactoriamente, QA aprueba formalmente el ticket.
 
 ---
