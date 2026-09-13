@@ -75,6 +75,7 @@ Ejemplos:
 ```text
 feature/registrar-solicitud-convenio
 feature/busqueda-aliados
+```
 
 ---
 
