@@ -17,3 +17,20 @@ El enfoque general será el siguiente:
 - Se realizarán pruebas de aceptación con usuarios representativos cuando la disponibilidad de estos lo permita.
 
 La estrategia se orientará principalmente a pruebas manuales, debido al contexto académico y al tamaño del proyecto. Sin embargo, podrán utilizarse herramientas de apoyo para validaciones técnicas cuando sean necesarias, además de herramientas de automatización si se cuenta con la disponibilidad suficiente para emplearlas.
+
+# Proceso de reporte / resolución de defectos
+
+Si en algún punto de las pruebas se encuentra un defecto que pueda afectar la calidad del software, se seguirán los siguientes pasos: 
+
+1. Crear el Issue:
+
+<img width="1825" height="966" alt="image" src="https://github.com/user-attachments/assets/dd4a1762-061b-4440-a8f5-af934b9c1110" />
+
+En la imagen se muestra el botón para crear el nuevo issue, y la plantilla asginada a los QA para llenar los respectivos campos.
+
+
+
+
+
+
+
