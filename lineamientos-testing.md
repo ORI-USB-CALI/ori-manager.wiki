@@ -82,7 +82,7 @@ Una vez aprobado (Merged), se repetirá el proceso de testing, donde se pueden d
 - Si el defecto persiste, el QA hace la retroalimentación con la evidencia, pasos, resultados esperados vs. resultados obtenidos, y no cierra el issue.
 - Si se detecta un nuevo defecto, se crea un `sub-issue`, es decir, un issue hijo vinculado a su issue padre, para darle seguimiento de forma independiente, como se puede ver en la siguiente imagen:
 
-<img width="1406" height="973" alt="image" src="https://github.com/user-attachments/assets/288b2110-6941-4889-8bb4-c37d7b5c67c4" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/288b2110-6941-4889-8bb4-c37d7b5c67c4" />
 
 
 
