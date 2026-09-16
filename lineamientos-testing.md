@@ -20,15 +20,47 @@ La estrategia se orientará principalmente a pruebas manuales, debido al context
 
 # Proceso de reporte / resolución de defectos
 
+## Creación del issue
+
 Si en algún punto de las pruebas se encuentra un defecto que pueda afectar la calidad del software, se seguirán los siguientes pasos: 
 
 1. Crear el Issue:
 
+En la siguiente imagen se muestra el botón para crear el nuevo issue, y la plantilla asginada a los QA para llenar los respectivos campos.
+
+
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/dd4a1762-061b-4440-a8f5-af934b9c1110" />
 
-En la imagen se muestra el botón para crear el nuevo issue, y la plantilla asginada a los QA para llenar los respectivos campos.
+Una vez en la plantilla, se llenan los datos correspondientes.
 
-<img width="934" height="828" alt="image" src="https://github.com/user-attachments/assets/f632360b-197e-40ff-9b81-faff20ea0cee" />
+<img width="906" height="812" alt="image" src="https://github.com/user-attachments/assets/9f928fd0-6087-4967-93c0-28f4eead72dd" />
+
+Entre ellos:
+
+- Título del issue.
+- Código de la Historia de usuario que se vio afectada.
+- Descripción del issue (agregar attachments si lo ven necesario).
+- Severidad / Impacto (clasifiquen el impacto del hallazgo según la escala establecida).
+- El entorno de pruebas donde se encontró el issue, sea `main` o `develop`.
+- Pasos para replicar el issue (agregar attachments si lo ven necesario).
+- Resultado Esperado vs. Resultado Obtenido (agregar attachments si lo ven necesario).
+- Datos de Prueba y Evidencias (opcional).
+- Seleccionar la checkbox de **Se confirmó que la incidencia se replica de manera consistente.**
+
+Por último, se asigna el issue al desarrollador que hizo la funcionalidad:
+
+<img width="625" height="155" alt="image" src="https://github.com/user-attachments/assets/2f319b71-6cae-4109-976e-4648cd588719" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
