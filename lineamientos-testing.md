@@ -76,7 +76,7 @@ El QA ve que el desarrollador linkeó un Pull Request con el issue, y tiene que 
 
 Una vez aprobado (Merged), se repetirá el proceso de testing, donde se pueden dar los siguientes escenarios:
 
-- Si el defecto ya no está presente, el QA puede dejar un comentario de retroalimentación, y cierra el issue.
+- Si el defecto ya no está presente, el QA puede dejar un comentario de retroalimentación, y cerrar el issue.
 - Si el defecto persiste, el QA hace la retroalimentación con la evidencia, pasos, resultados esperados vs. resultados obtenidos, y no cierra el issue.
 - Si se detecta un nuevo defecto, se crea un `sub-issue`, es decir, un issue hijo vinculado a su issue padre, para darle seguimiento de forma independiente, como se puede ver en la siguiente imagen:
 
