@@ -55,15 +55,13 @@ Una vez asignado, el desarrollador le llegará una notificación con el issue, c
 
 <img width="1086" alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
 
-De forma obligatoria el desarrollador seguirá los lineamientos del branching strategy: branches que sean para `fixes` se nombrarán como: `fix/<ID_del_issue>`, 
+De forma obligatoria el desarrollador seguirá los lineamientos del branching strategy: branches que sean para `fixes` se nombrarán como: `fix/<ID_del_issue>`.
 
-Con lo anterior, el desarrollador crear la rama en su local, corregir los errores, hace el `push` al repositorio, y hace el respectivo Pull Request a `develop`. Una vez hecho esto, el desarrollador tendrá que seleccionar la opción de linkear el Pull Request con el issue asignado.
+Con lo anterior, el desarrollador crea la branch en su local, corrige el defecto, hace el `push` al repositorio desde su branch, y hace el respectivo Pull Request a `develop`. Una vez hecho esto, el desarrollador tendrá que seleccionar la opción de linkear el Pull Request con el issue asignado.
 
 <img width="1837" alt="image" src="https://github.com/user-attachments/assets/b90c3ab6-d869-432b-9b9d-6fb8ff77ff77" />
 
-
 **Se usó cualquier Pull Request de ejemplo, ignorar el contenido de este.**
-
 
 <img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/c1288a72-88a0-4831-8e27-449bb807d1f1" />
 
