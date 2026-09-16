@@ -53,7 +53,7 @@ Por último, se asigna el issue al desarrollador que hizo la funcionalidad:
 
 Una vez asignado, el desarrollador le llegará una notificación con el issue, como se observa en la siguiente imagen:
 
-<img width="1086"alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
+<img width="1086" alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
 
 
 
