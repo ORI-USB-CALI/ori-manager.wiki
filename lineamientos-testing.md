@@ -61,9 +61,13 @@ De forma obligatoria tiene que seguir los lineamientos del branching strategy: b
 
 Con lo anterior, el desarrollador tiene varias opciones para darle solución.
 
-1. Crear la rama en su local, corregir los errores, hacer el `push` al repositorio, y hacer el respectivo Pull Request a `develop`. Una vez hecho esto, se tendrá que seleccionar que la opción de linkear el Pull Request con el issue.
+1. Crear la rama en su local, corregir los errores, hacer el `push` al repositorio , y hacer el respectivo Pull Request a `develop`. Una vez hecho esto, se tendrá que seleccionar la opción de linkear el Pull Request con el issue.
 
 <img width="1837" alt="image" src="https://github.com/user-attachments/assets/b90c3ab6-d869-432b-9b9d-6fb8ff77ff77" />
+
+
+>[!note] Se usó cualquier Pull Request de ejemplo, no se le presta atención al contenido.
+
 
 <img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/c1288a72-88a0-4831-8e27-449bb807d1f1" />
 
