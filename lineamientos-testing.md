@@ -28,6 +28,9 @@ Si en algún punto de las pruebas se encuentra un defecto que pueda afectar la c
 
 En la imagen se muestra el botón para crear el nuevo issue, y la plantilla asginada a los QA para llenar los respectivos campos.
 
+<img width="934" height="828" alt="image" src="https://github.com/user-attachments/assets/f632360b-197e-40ff-9b81-faff20ea0cee" />
+
+
 
 
 
