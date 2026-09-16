@@ -49,27 +49,29 @@ Por último, se asigna el issue al desarrollador que hizo la funcionalidad:
 
 <img width="625" height="155" alt="image" src="https://github.com/user-attachments/assets/2f319b71-6cae-4109-976e-4648cd588719" />
 
-## Vista del desarrollador que recibe el issue
+## Proceso del desarrollador para arreglar el issue
 
 Una vez asignado, el desarrollador le llegará una notificación con el issue, como se observa en la siguiente imagen:
 
 <img width="1086" alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
 
+De forma obligatoria el desarrollador seguirá los lineamientos del branching strategy: branches que sean para `fixes` se nombrarán como: `fix/<ID_del_issue>`, 
 
-
-De forma obligatoria tiene que seguir los lineamientos del branching strategy: branches que sean para `fixes` se nombrarán como: `fix/<ID_del_issue>`, 
-
-Con lo anterior, el desarrollador tiene varias opciones para darle solución.
-
-1. Crear la rama en su local, corregir los errores, hacer el `push` al repositorio , y hacer el respectivo Pull Request a `develop`. Una vez hecho esto, se tendrá que seleccionar la opción de linkear el Pull Request con el issue.
+Con lo anterior, el desarrollador crear la rama en su local, corregir los errores, hace el `push` al repositorio, y hace el respectivo Pull Request a `develop`. Una vez hecho esto, el desarrollador tendrá que seleccionar la opción de linkear el Pull Request con el issue asignado.
 
 <img width="1837" alt="image" src="https://github.com/user-attachments/assets/b90c3ab6-d869-432b-9b9d-6fb8ff77ff77" />
 
 
->[!note] Se usó cualquier Pull Request de ejemplo, no se le presta atención al contenido.
+**Se usó cualquier Pull Request de ejemplo, ignorar el contenido de este.**
 
 
 <img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/c1288a72-88a0-4831-8e27-449bb807d1f1" />
+
+Una vez linkeado, el QA le dará la respectiva revisión.
+
+## Vuelve y juega
+
+<img width="908" height="388" alt="image" src="https://github.com/user-attachments/assets/66998257-39b1-476f-82cb-47e3962f42e0" />
 
  
 
