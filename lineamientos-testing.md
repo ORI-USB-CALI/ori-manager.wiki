@@ -43,7 +43,7 @@ Entre ellos:
 - Pasos para replicar el issue (agregar attachments si lo ven necesario).
 - Resultado Esperado vs. Resultado Obtenido (agregar attachments si lo ven necesario).
 - Datos de Prueba y Evidencias (opcional).
-- Seleccionar la checkbox de **Se confirmó que la incidencia se replica de manera consistente.**
+- Seleccionar la checkbox: **Se confirmó que la incidencia se replica de manera consistente.**
 
 Por último, se asigna el issue al desarrollador que hizo la funcionalidad:
 
@@ -51,10 +51,23 @@ Por último, se asigna el issue al desarrollador que hizo la funcionalidad:
 
 ## Vista del desarrollador que recibe el issue
 
-Una vez creado, el desarrollador le llegará una notificación con el issue, como se observa en la siguiente imagen:
+Una vez asignado, el desarrollador le llegará una notificación con el issue, como se observa en la siguiente imagen:
 
-<img width="1086" height="56" alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
+<img width="1086"alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
 
+
+
+De forma obligatoria tiene que seguir los lineamientos del branching strategy: branches que sean para `fixes` se nombrarán como: `fix/<ID_del_issue>`, 
+
+Con lo anterior, el desarrollador tiene varias opciones para darle solución.
+
+1. Crear la rama en su local, corregir los errores, hacer el `push` al repositorio, y hacer el respectivo Pull Request a `develop`. Una vez hecho esto, se tendrá que seleccionar que la opción de linkear el Pull Request con el issue.
+
+<img width="1837" alt="image" src="https://github.com/user-attachments/assets/b90c3ab6-d869-432b-9b9d-6fb8ff77ff77" />
+
+<img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/c1288a72-88a0-4831-8e27-449bb807d1f1" />
+
+ 
 
 
 
