@@ -24,7 +24,7 @@ Si en algún punto de las pruebas se encuentra un defecto que pueda afectar la c
 
 1. Crear el Issue:
 
-<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/dd4a1762-061b-4440-a8f5-af934b9c1110" />
+<img width="1000" height="562" alt="image" src="https://github.com/user-attachments/assets/dd4a1762-061b-4440-a8f5-af934b9c1110" />
 
 En la imagen se muestra el botón para crear el nuevo issue, y la plantilla asginada a los QA para llenar los respectivos campos.
 
