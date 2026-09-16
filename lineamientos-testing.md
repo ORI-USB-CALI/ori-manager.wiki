@@ -67,11 +67,25 @@ Con lo anterior, el desarrollador crear la rama en su local, corregir los errore
 
 <img width="402" height="379" alt="image" src="https://github.com/user-attachments/assets/c1288a72-88a0-4831-8e27-449bb807d1f1" />
 
-Una vez linkeado, el QA le dará la respectiva revisión.
+Una vez linkeado, el desarrollador puede dejar un comentario en el issue diciendo que ya se resolvió, como se observa en la primera imagen de la siguiente sección.
 
 ## Vuelve y juega
 
-<img width="908" height="388" alt="image" src="https://github.com/user-attachments/assets/66998257-39b1-476f-82cb-47e3962f42e0" />
+El QA ve que el desarrollador linkeó un Pull Request con el issue, y tiene que esperar a que este sea aprobado por el Líder Técnico.
+
+
+<img width="937" height="551" alt="image" src="https://github.com/user-attachments/assets/dfa116d7-5040-4fbb-897f-8b00e60e5993" />
+
+Una vez aprobado (Merged), se repetirá el proceso de testing, donde se pueden dar los siguientes escenarios:
+
+- Si el defecto ya no está presente, el QA puede dejar un comentario de retroalimentación, y cierra el issue.
+- Si el defecto persiste, el QA hace la retroalimentación con la evidencia, pasos, resultados esperados vs. resultados obtenidos, y no cierra el issue.
+- Si se detecta un nuevo defecto, se crea un `sub-issue`, es decir, un issue hijo vinculado a su issue padre, para darle seguimiento de forma independiente, como se puede ver en la siguiente imagen:
+
+<img width="1406" height="973" alt="image" src="https://github.com/user-attachments/assets/288b2110-6941-4889-8bb4-c37d7b5c67c4" />
+
+
+
 
  
 
