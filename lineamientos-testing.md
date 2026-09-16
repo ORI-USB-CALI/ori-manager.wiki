@@ -69,7 +69,7 @@ Con lo anterior, el desarrollador crear la rama en su local, corregir los errore
 
 Una vez linkeado, el desarrollador puede dejar un comentario en el issue diciendo que ya se resolvió, como se observa en la primera imagen de la siguiente sección.
 
-## Vuelve y juega
+## Proceso de testing y decisión
 
 El QA ve que el desarrollador linkeó un Pull Request con el issue, y tiene que esperar a que este sea aprobado por el Líder Técnico.
 
