@@ -20,11 +20,9 @@ La estrategia se orientará principalmente a pruebas manuales, debido al context
 
 # Proceso de reporte / resolución de defectos
 
-## Creación del issue
-
 Si en algún punto de las pruebas se encuentra un defecto que pueda afectar la calidad del software, se seguirán los siguientes pasos: 
 
-1. Crear el Issue:
+## Creación del issue
 
 En la siguiente imagen se muestra el botón para crear el nuevo issue, y la plantilla asginada a los QA para llenar los respectivos campos.
 
@@ -50,6 +48,12 @@ Entre ellos:
 Por último, se asigna el issue al desarrollador que hizo la funcionalidad:
 
 <img width="625" height="155" alt="image" src="https://github.com/user-attachments/assets/2f319b71-6cae-4109-976e-4648cd588719" />
+
+## Vista del desarrollador que recibe el issue
+
+Una vez creado, el desarrollador le llegará una notificación con el issue, como se observa en la siguiente imagen:
+
+<img width="1086" height="56" alt="image" src="https://github.com/user-attachments/assets/33b40591-f0ad-4c9e-9460-abcfa008526b" />
 
 
 
