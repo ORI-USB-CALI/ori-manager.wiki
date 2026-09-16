@@ -82,7 +82,7 @@ Una vez aprobado (Merged), se repetirá el proceso de testing, donde se pueden d
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/288b2110-6941-4889-8bb4-c37d7b5c67c4" />
 
-Con todo lo anterior, ya queda el ciclo definido.
+Con todo lo anterior, el proceso se repite hasta que no hayan defectos presentes en el software.
 
 
 
