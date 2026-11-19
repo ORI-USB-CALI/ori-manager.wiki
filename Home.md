@@ -25,6 +25,7 @@ Bienvenido a la wiki de **ORI Manager**, el sistema de gestión y trazabilidad d
 | Configurar la base en la nube | [Supabase](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/supabase.md) |
 | Publicar una versión en producción | [Runbook de producción](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/production-release.md) |
 | Ver todos los manuales operativos | [Manuales operativos](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/README.md) |
+| Recibir el código y los accesos | [Transferencia técnica](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/transferencia-tecnica.md) |
 | Código fuente | [Backend](https://github.com/ORI-USB-CALI/ori-manager/tree/main/backend) · [Frontend](https://github.com/ORI-USB-CALI/ori-manager/tree/main/frontend) |
 
 ## Soy del equipo de desarrollo

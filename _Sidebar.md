@@ -10,6 +10,7 @@
 - [Instalación desde cero](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/manual-tecnico-instalacion.md)
 - [Base de datos](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/base-de-datos/README.md)
 - [Arquitectura](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/architecture/overview.md)
+- [Transferencia técnica](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/operations/transferencia-tecnica.md)
 
 **Para desarrollo**
 - [Lineamientos de desarrollo](lineamientos-desarrollo)
