@@ -11,9 +11,9 @@ Bienvenido a la wiki de **ORI Manager**, el sistema de gestión y trazabilidad d
 |---|---|
 | Aprender a usar la plataforma paso a paso | [Manual de usuario](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/manual-usuario.md) |
 | Ver el flujo completo en video (15 min) | [Video tutorial](https://drive.google.com/file/d/1JG-D8WC7pb1cnFA5vYG4QW4Y8gUik1GR/view?usp=drivesdk) |
-| Revisar un convenio como contraparte, sin cuenta | Se entra con un enlace individual con token. Ver [HU-14 — Revisión de la contraparte](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/hu/hu-14-contraparte.md) |
-| Firmar un convenio, sin cuenta | Se entra con un enlace individual con token. Ver [HU-15 — Revisión final y firmas](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/hu/hu-15-firmas.md) |
-| Saber qué historias están terminadas | [Estado de las historias de usuario](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/product/estado-hu-2026-10-13.md) |
+| Consultar los convenios vigentes, sin cuenta | [Manual de usuario, sección 5: directorio público](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/manual-usuario.md#5-directorio-público-de-convenios) |
+| Revisar un convenio como contraparte, sin cuenta (con el enlace del correo) | [Manual de usuario, sección 16: revisión de la contraparte](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/manual-usuario.md#16-revisión-de-la-contraparte) |
+| Firmar un convenio, sin cuenta (con el enlace del correo) | [Manual de usuario, sección 17: revisión final y firmas](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/manual-usuario.md#17-revisión-final-y-firmas) |
 
 ## Soy de TI: quiero instalar, desplegar u operar el sistema
 
@@ -33,6 +33,7 @@ Bienvenido a la wiki de **ORI Manager**, el sistema de gestión y trazabilidad d
 - [Instalación del entorno de desarrollo en Windows](./Instalación-del-entorno-de-desarrollo)
 - [Lineamientos Testing](./lineamientos-testing)
 - [Política de documentación continua](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/development/documentation-policy.md)
+- [Estado de las historias de usuario](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/product/estado-hu-2026-10-13.md) (corte 13/10/2026; la fuente vigente es el backlog en Notion)
 - [Centro documental](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/README.md): índice de historias de usuario, historias técnicas y sprints.
 - Sprints: [Sprint 1](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/sprints/sprint-01.md) · [Sprint 2](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/sprints/sprint-02.md) · [Sprint 3](https://github.com/ORI-USB-CALI/ori-manager/blob/main/docs/sprints/sprint-03.md)
 
